@@ -1,0 +1,21 @@
+.contacto {
+  padding: 30px;
+  text-align: center;
+}
+
+.contacto h2 {
+  color: #1976d2;
+}
+
+.contacto button {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contacto button:hover {
+  background-color: #125ca1;
+}

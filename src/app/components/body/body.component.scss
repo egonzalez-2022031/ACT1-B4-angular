@@ -1,0 +1,33 @@
+.imagen-empresa {
+  width: 500px;
+  max-width: 100%;
+  border-radius: 10px;
+  display: block;
+  margin: 20px auto;
+}
+.contenido {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+.bienvenida {
+  text-align: center;
+}
+
+.bienvenida h1 {
+  color: #1976d2;
+}
+
+.servicios {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.servicio {
+  display: inline-block;
+  width: 25%;
+  margin: 10px;
+  padding: 20px;
+  background-color: #f2f2f2;
+  border-radius: 10px;
+}
